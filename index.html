@@ -46,10 +46,10 @@ button:focus-visible{outline:2px solid #4FBDD4;outline-offset:3px}
 <script>
 (function(){
 'use strict';
-var C={"id": "24a92f54", "it": 1000000, "salt": "eD6aaj8rpvwJMpPTaN/Aew==", "iv": "45FYsyutRpBOOjeE", "parts": ["24a92f54.txt"]},D=document,R=D.documentElement,f=D.getElementById('f'),p=D.getElementById('p'),g=D.getElementById('g'),m=D.getElementById('m'),s=D.getElementById('s'),K='tdb_k_'+C.id;
+var C={"id": "792adea9", "it": 1000000, "salt": "hBQ1xVFsYw4AtXUcbSN9Jg==", "iv": "+GeDNtVowZRtqge4", "parts": ["792adea9.txt"]},D=document,R=D.documentElement,f=D.getElementById('f'),p=D.getElementById('p'),g=D.getElementById('g'),m=D.getElementById('m'),s=D.getElementById('s'),K='tdb_k_'+C.id;
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,go=0,raf=0,off=false;
 function b(t){var x=atob(t),u=new Uint8Array(x.length);for(var i=0;i<x.length;i++)u[i]=x.charCodeAt(i);return u}
-function norm(v){return v.normalize('NFKC').trim().toLowerCase().replace(/[\s\-\u2010-\u2015]+/g,'-')}
+function norm(v){return v.normalize('NFKC').trim().toLowerCase().replace(/[\s\-\u2010-\u2015]+/g,'')}
 
 /* the dots: three rings that breathe, then open outward */
 var c=D.getElementById('c'),x=c.getContext('2d'),W,H,N=[],t0=performance.now();
